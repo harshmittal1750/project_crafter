@@ -1,0 +1,56 @@
+{
+  "name": "project-crafter",
+  "version": "1.0.0",
+  "description": "A modern CLI tool for creating Next.js and React projects with automatic setup for Tailwind CSS, authentication, and more",
+  "main": "src/cli.js",
+  "bin": {
+    "project-crafter": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "echo \"Add linting here\"",
+    "prepublishOnly": "echo \"Running pre-publish checks\""
+  },
+  "keywords": [
+    "cli",
+    "nextjs",
+    "react",
+    "tailwindcss",
+    "authentication",
+    "web3",
+    "rainbowkit",
+    "nextauth",
+    "project-generator",
+    "boilerplate",
+    "scaffold",
+    "typescript"
+  ],
+  "author": {
+    "name": "Harsh Mittal",
+    "email": "harshmittal.dev@gmail.com",
+    "url": "https://harshmittal.dev"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harshmittal170/project-crafter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/harshmittal170/project-crafter/issues"
+  },
+  "homepage": "https://github.com/harshmittal170/project-crafter#readme",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "commander": "^14.0.0",
+    "inquirer": "^12.9.3"
+  }
+}
